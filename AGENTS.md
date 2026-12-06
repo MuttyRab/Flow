@@ -548,3 +548,7 @@ run that occupies a physical device, and the resulting diff is thousands of line
 - Profile size is **not** a measure of startup work: it records everything executed during the
   journey on any thread, so moving work to a background thread keeps it in the profile. Use
   `StartupBenchmark` (`:benchmark:connectedBenchmarkReleaseAndroidTest`) to measure.
+
+## UI/UX design
+
+For interface design, redesign, or visual review, read and apply `.agents/skills/ui-ux-design/SKILL.md`. Use it alongside existing project standards, preserving established behavior unless the brief calls for a change. The bundled copy works offline; update it through reviewed documentation-only changes.
